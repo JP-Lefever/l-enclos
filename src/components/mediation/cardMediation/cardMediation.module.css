@@ -13,8 +13,12 @@
     color: var(--secondary-color);
 }
 
+.h2{
+    font-weight: bolder;
+}
 .p{
     font-weight: bolder;
+
 }
 
 .imageWrapper {
@@ -36,8 +40,8 @@
 
 .div {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 0.4em;
     justify-content: center;
     text-align: center;
     font-size: 1.5em;
