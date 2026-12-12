@@ -27,7 +27,10 @@ export const team : TeamsProps[] = [
         image : "/images/team/Laurine.webp",
         name : "LAURINE FIRMIN",
         role : "SCÉNOGRAPHE",
-        description : "En tant que scénographe, Laurine débute sa formation au Pavillon Bosio (Monaco) où elle étudie simultanément les arts plastiques et la scénographie. Après quoi, elle s'installe à Strasbourg pour intégrer l’atelier de scénographie de la HEAR dont elle sort diplômée en 2020. Elle y développe un goût pour les formes transversales, entre arts plastiques, musique, danse et théâtre. Dans ses collaborations avec Françoise Tartinville, Serge Lipszy, Olivier Chapelet ou Nicolaís Medero Larrosa, elle redessine la relation interprètes spectateur.rice.s communément établie au travers de dispositifs bi-frontaux ou immersifs et s’intéresse à la mise en mouvement de l’espace par les corps, le son ou encore la lumière. Un intérêt pour les modalités d’écriture de l’espace et d’organisations de l’attention qu'elle développe également au sein du Master danse de l’université Paris 8 où elle fait la connaissance de Rose Morel, avant de s'installer en région Toulousaine. La marche et la linogravure font également partie de ses pratiques. Elle y explore notre relation aux paysages et leurs (dé)compositions. Laurine entre dans l’équipe de la Cie de l’Enclos lors de la création de J’ai 17 ans pour toujours. "
+        description : "Laurine est artiste et scénographe. Son travail s’est construit à la croisée des arts plastiques et de la scénographie, notamment au Pavillon Bosio, à la Haute Ecoles des Arts du Rhin et à l’Université Paris 8. Elle y développe un goût pour les formes transversales et une réflexion sur la perception dynamique de l’espace. \n" +
+            "Depuis 2019, elle se consacre majoritairement à des projets de scénographie de spectacle, et collabore avec différentes compagnies comme Ah ! Le Destin, Semis-Babillage, Créature Ingrate, Les Molécules Amnésiques ou encore L'Enclos. \n" +
+            "En 2023, elle cofonde la compagnie Les Insensées avec la chorégraphe Rose Morel, autour de sa première création Entre les lignes. \n" +
+            "En 2026, elle devient artiste accompagnatrice pour les filières danse et théâtre de l’INSA à Toulouse.\n "
     },
     {
         id : 5,
@@ -35,5 +38,26 @@ export const team : TeamsProps[] = [
         name : "BENJAMIN CAMBRONNE ",
         role : "TECHNICIEN",
         description : "Benjamin se forme en tant que technicien au centre de formation professionnelle aux techniques du spectacle vivant, de l’audiovisuel et du cinéma (TSV) en 2023. Il rejoint directement après sa formation la Compagnie de L'Enclos pour devenir le régisseur technique de la Cie ainsi que la Compagnie En transition. Il est multitache puisqu'il assure la régie son, lumière et vidéo. En parralèle, il compose pour des compagnies comme La Cocasse Compagnie "
+
+    },
+
+]
+
+export const bureau: TeamsProps[] = [
+    {
+        id : 1,
+        image : "/images/team/cie.png",
+        name : "MARIANA GEORGIEVA",
+        role : "Presidente",
+        description : ""
+
+    },
+    {
+        id : 2,
+        image : "/images/team/cie.png",
+        name : "ADELE DAHURON",
+        role : "Trésorière et secrétaire",
+        description : ""
+
     },
 ]
