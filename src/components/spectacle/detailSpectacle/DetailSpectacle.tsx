@@ -79,6 +79,7 @@ export default function DetailSpectacle({
 					<article className={styles.head}>
 						<h1 className={styles.h1}>{"La Compagnie L'Enclos"}</h1>
 						<h2 className={styles.h2Title}>{data.title}</h2>
+						<h2 className={styles.h2Title}>{data.title2}</h2>
 						{data.slug === "j-ai-17-ans-pour-toujours" &&
 						<h2 className={styles.h2sub}>{data.writing}</h2>
 						}
@@ -140,7 +141,7 @@ export default function DetailSpectacle({
 					<ScrollAnimation className={styles.info}>
 						<div>
 							<h3 className={styles.h3}>Ecriture</h3>
-							<p className={styles.p}>{data.writing}</p>
+							{data.slug === "Homo" ? <p className={styles.p}>{data.directedBy}</p> : <p className={styles.p}>{data.writing}</p> }
 						</div>
 						<div>
 							<h3 className={styles.h3}>Mise en scène</h3>

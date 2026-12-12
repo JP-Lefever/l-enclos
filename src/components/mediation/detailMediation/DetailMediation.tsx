@@ -51,12 +51,14 @@ console.log(dataInter);
 				<article className={styles.head}>
 					<h1 className={styles.h1}>{"La Compagnie L'Enclos"}</h1>
 					<h2 className={styles.h2Title}>{data.title}</h2>
+					<h2 className={styles.h2Title}>{data.title2}</h2>
 					<article className={styles.propos}>
 								<Markdown>{data.shortPres}</Markdown>
 					</article>
 				</article>
 				<article className={styles.articleInfo}>
 					<ScrollAnimation className={styles.story}>
+						<h4>{"Présentation"}</h4>
 						{data.pres.split("\n").map((paragraph, i) => (
 							<article className={styles.text} key={i}><Markdown>{paragraph}</Markdown></article>
 						))}
@@ -108,7 +110,9 @@ console.log(dataInter);
 					</article>
 					<article>
 						<h3 className={styles.h3}>{data.second}</h3>
-						<p className={styles.p}>{data.presSecond}</p>
+						<div className={styles.p}>
+							<Markdown>{data.presSecond}</Markdown>
+						</div>
 					</article>
 					{!open && (
 						<button type={"button"} className={styles.button} onClick={handleOpen}>{"Voir plus"}</button>

@@ -1,7 +1,6 @@
 import TransitionLink from "@/components/ui/transitionLink/TransitionLink";
 import styles from "./cardMediation.module.css";
 import Image from "next/image";
-import { ArrowRight } from 'lucide-react';
 import type { MediationProps} from "@/types/definitions";
 
 export default function CardMediation( {data} : {data : MediationProps}) {
@@ -14,7 +13,7 @@ export default function CardMediation( {data} : {data : MediationProps}) {
             className={styles.article}
             key={data.id}
         >
-            <h2 className={styles.p}>{data.name}</h2>
+            <h2 className={styles.h2}>{data.name}</h2>
             <figure className={styles.imageWrapper}>
                 <Image
                     className={styles.image}
@@ -24,8 +23,8 @@ export default function CardMediation( {data} : {data : MediationProps}) {
                 />
             </figure>
             <div className={styles.div}>
-                {/*<ArrowRight/>*/}
-                <p>{data.title}</p>
+               <p className={styles.p}>{data.title}</p>
+                <p className={styles.p}>{data.title2}</p>
             </div>
         </TransitionLink>
     )

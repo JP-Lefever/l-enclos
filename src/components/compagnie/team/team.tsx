@@ -2,7 +2,7 @@
 
 import styles from "./team.module.css"
 import Image from "next/image";
-import {team} from "@/assets/data/placeholder-data-team"
+import {team, bureau} from "@/assets/data/placeholder-data-team"
 import {TeamsProps} from "@/types/definitions";
 import {useState} from "react";
 
@@ -13,6 +13,25 @@ export default function Team(){
 console.log(isOpen)
     return (
         <>
+        <h2 className={styles.h2Head}>{"Le bureau"}</h2>
+            <section className={styles.teamContainer}>
+                {bureau.map((b : TeamsProps)=>(
+                    <article className={styles.article} key={b.id}>
+                        <figure className={styles.figure}>
+                            <Image className={styles.image} fill={true} src={b.image} alt={b.name}/>
+                        </figure>
+                        <h2 className={styles.h2}>{b.name}</h2>
+                        <h3 className={styles.h3}>{b.role}</h3>
+                        <div
+                            className={`${styles.description} ${
+                                isOpen === b.name ? styles.descriptionOpen : ""
+                            }`}
+                        >
+                        </div>
+                    </article>
+                ))}
+            </section>
+        <h2 className={styles.h2Head}>{"L'équipe artistique"}</h2>
             <section className={styles.teamContainer}>
                     {team.map((c: TeamsProps) => (
                         <article className={styles.article} key={c.id}>

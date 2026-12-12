@@ -14,6 +14,7 @@ export default async function DetailMediationPage(props: {
 	if(!date.success){
 		return notFound()
 	}
+
 console.log(date.data);
 	return (
 		<>
