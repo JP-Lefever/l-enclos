@@ -24,7 +24,7 @@ export const team : TeamsProps[] = [
     },
     {
         id : 4,
-        image : "/images/team/Laurine.webp",
+        image : "/images/team/laurine.webp",
         name : "LAURINE FIRMIN",
         role : "SCÉNOGRAPHE",
         description : "Laurine est artiste et scénographe. Son travail s’est construit à la croisée des arts plastiques et de la scénographie, notamment au Pavillon Bosio, à la Haute Ecoles des Arts du Rhin et à l’Université Paris 8. Elle y développe un goût pour les formes transversales et une réflexion sur la perception dynamique de l’espace. \n" +
