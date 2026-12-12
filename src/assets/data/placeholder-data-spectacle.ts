@@ -6,7 +6,8 @@ const cardData : SpectacleProps[] = [
 		id: 1,
 		slug: "te-souviens-tu-du-jour-ou-j-ai-coupe-mes-cheveux",
 		status: "En diffusion",
-		title: "Te souviens tu du jour ou j'ai coupé mes cheveux ?",
+		title: `Te souviens tu du jour `,
+		title2: "où j'ai coupé mes cheveux ?",
 		public: "Spectacle familial, à partir de 5 ans.",
 		duration: "45 minutes",
 		image_url: "/images/affiche_te_souviens_tu.webp",
@@ -29,9 +30,9 @@ Moqués par les autres enfants et observés avec étonnement par les adultes, Ma
 La pièce parle avant tout de la découverte de soi, du retour à l'enfance, des premières collisions de l'individu avec l'opinion dominante, des codes de genre que les parents transmettent inconsciemment à leurs enfants. Nous revendiquons le besoin pour chaque enfant de trouver son propre chemin vers ce qui fera de lui un adulte ouvert d'esprit et bien dans sa peau.\nNotre travail s'est axé principalement sur la recherche des notions même du féminin et du masculin dans toutes leurs complexités. Nous avons souhaité regarder ces deux forces à la façon du yin et du yang, indissociables, complémentaires dans l'équilibre de chaque individu qu'il soit homme ou femme. Ainsi, nous souhaitons que chacun puisse affronter les carcans dans lesquels la société moderne souhaite dès notre plus jeune âge nous enfermer (les publicités, les jouets, les codes couleurs…).`,
 		jauge: "200 personnes",
 		plateau: "Ouverture 5 m / profondeur 4 m / hauteur 3,5 m sous projecteurs.",
-		regie: `Besoin d'une salle équipée en son et en lumière. Régisseur compagnie. Version avec technique réduite possible.
+		regie: `Besoin d'une salle équipée en son et en lumière. Régisseur compagnie. 
 		
-Dispose d'une version hors les murs (matériel necessaire : 1 enceiente`,
+Dispose d'une version hors les murs (matériel necessaire : 1 enceinte)`,
 	},
 	{
 		id: 2,
@@ -43,16 +44,19 @@ Dispose d'une version hors les murs (matériel necessaire : 1 enceiente`,
 		duration: "1 heure",
 		writing: "Texte de Jacques Descorde",
 		directedBy: "Mariana Georgieva et Sandra Wichurski",
-		interpretation: "Anita Schultz-Moszkowskiet Sandra Wichurski",
+		interpretation: "Anita Schultz-Moszkowski et Sandra Wichurski",
 		image_spec: "/images/affiche.webp",
 		music: "Junior Benyson, Guillaume Mahenc, Benoit Bornes et Idris Jimser",
 		sceno: "Ariane Germain",
 		light: "Rémi Dubot et Benjamin Cambronne",
 		assistant: "Magali Zaphiropoulo, Anita Schultz-Moszkowskiet",
 		theme: "Spectacle tout public sur l’adolescence en manque de repères",
-		resume: `Stella et Adèle, deux amies de 17 ans, passent une énième nuit, perchées sur le toit de leur immeuble. Stella ne parle plus à son père suite à la mort de sa mère. Adèle attend depuis plusieurs jours des nouvelles de son amoureux qui s’est enfui de chez lui.\n Obnubilées par leurs préoccupations personnelles, les deux filles traversent des nuits ensemble à rêver d’une vie meilleure. Elles inventent des histoires sur la vie des gens qu’elles aperçoivent à travers les fenêtres et balcons encore éclairés des immeubles d’en face. Elles se moquent du désespoir des autres pour ne pas penser aux fragilités de leurs propres histoires.\n Mais cette nuit sera différente. Cette nuit marquera le point final de leur enfance et ne leur permettra plus d'échapper à leurs destinées.
+		resume: `Stella et Adèle, deux amies de 17 ans, passent une énième nuit, perchées sur le toit de leur immeuble. Stella ne parle plus à son père suite à la mort de sa mère. Adèle attend depuis plusieurs jours des nouvelles de son amoureux qui s’est enfui de chez lui.
+Obnubilées par leurs préoccupations personnelles, les deux filles traversent des nuits ensemble à rêver d’une vie meilleure. Elles inventent des histoires sur la vie des gens qu’elles aperçoivent à travers les fenêtres et balcons encore éclairés des immeubles d’en face. Elles se moquent du désespoir des autres pour ne pas penser aux fragilités de leurs propres histoires.
+Mais cette nuit sera différente. Cette nuit marquera le point final de leur enfance et ne leur permettra plus d'échapper à leurs destinées.
+
 		`,
-		propos :  `“J’ai 17 ans pour toujours” est avant tout une fiction qui raconte l’histoire de ces deux adolescentes dont le quotidien n’est pas toujours rose. Stella et Adèle montent chaque nuit sur ce toit pour fuir la triste réalité des adultes qui les entourent, pour traverser le monde à leur manière, avec leurs espoirs d’une vie où tout semble encore possible. Mais que se passe-t-il quand on arrive à l’âge où l’on ne peut plus faire semblant, où la réalité vient percuter nos idéaux, où le doute s’installe quant à l’accomplissement de nos rêves, où notre horizon semble se rétrécir à l’image des fenêtres qui s’éteignent les unes après les autres, au fil de la nuit…\nPar le texte de Jacques Descorde, nous avons voulu explorer cette adolescence-là, livrée à elle-même, immergée dans les immeubles, la pauvreté et le chômage. Nous avons souhaité mettre en lumière ces adolescents qui grandissent sans figure de repère pour les accompagner, au sein de foyers familiaux complexes et qui, malgré la brutalité de leur vie, gardent une rage de vivre et une soif d’idéaux. À l’image de Stella et Adèle, qui rêvent, pour l’une, de trouver son étoile qui la guidera et, pour l’autre, de partir très loin d’ici pour rejoindre son amoureux.`,
+		propos :  `J'ai 17 ans pour toujours raconte la grande transformation qu'est l'adolescence, la transformation du corps et de l'esprit, de la pensée bouillonnante, de l'âge charnière des 17 ans où l'on va de manière imminente être projeté dans « la vraie vie », dans le monde des adultes. Ce monde qui les attend, Stella et Adèle le voient d'un mauvais œil. Toutes les histoires qu'elles inventent, des adultes qu'elles aperçoivent du toit terrasse de leur immeuble sont teintées d'une grande noirceur : des histoires de trahison amoureuse, de culpabilité, de remords, de solitude…. Ces histoires sortent de leur imagination mais sont surtout nourries par leur propre réalité où les adultes qui les entourent, en première ligne leurs parents, semblent tous enlisés dans leurs problèmes, dans leurs regrets d'une vie qu'ils auraient aimé différente. Elles grandissent alors dans un monde désenchanté où elles ne s'y retrouvent pas, où les repères leur manquent pour trouver leur place, pour appréhender les premiers choix « d'adulte » qu'elles vont devoir faire.`,
 		jauge: "200 personnes",
 		plateau: "Ouverture 8 m / profondeur 6 m / hauteur 3,5 m sous projecteurs.",
 		regie: `Sol recouvert de tapis de danse noir. Salle noir total. Besoin d'une salle équipée en son et en lumière. 
@@ -67,7 +71,7 @@ Dispose d'une version hors les murs (matériel necessaire : 1 enceiente`,
 		public: "Tout public, à partir de 14 ans.",
 		image_url: "/images/homo_sapiens.webp",
 		duration: "",
-		writing: "Ecrit par Sandra Wichurski",
+		writing: "Ecriture et mise en scène par Sandra Wichurski",
 		directedBy: "Sandra Wichurski",
 		image_spec: "/images/homo_sapiens.webp",
 		music: "",
@@ -76,9 +80,11 @@ Dispose d'une version hors les murs (matériel necessaire : 1 enceiente`,
 		video: "",
 		assistant: "",
 		theme: "Spectacle tout public sur les dérives d’une société toujours plus connectée",
-		resume: `Homo Sapiens 5.0 raconte l'histoire de Nelle, Soli et Habi, dans le monde dystopique de l'an 2070. Assistés par leur IA, ils habitent ce nouveau monde où ils n'ont plus à travailler, où il n'est plus nécessaire de se déplacer grâce à leur Digital Box : la machine qui a remplacé toutes les autres machines et qui, avec ses multiples fonctionnalités, leur assure une vie parfaitement confortable et sécurisée. Jusqu'au jour où un bug dans la matrice va venir bouleverser leurs Certitudes… 
+		resume: `_Homo Sapiens 5.0_ raconte l'histoire de Nelle, Soli et Habi, dans le monde dystopique de l'an 2070. Assistés par leur IA, ils habitent ce nouveau monde où ils n'ont plus à travailler, où il n'est plus nécessaire de se déplacer grâce à leur Digital Box : la machine qui a remplacé toutes les autres machines et qui, avec ses multiples fonctionnalités, leur assure une vie parfaitement confortable et sécurisée. Jusqu'au jour où un bug dans la matrice va venir bouleverser leurs Certitudes… 
 		`,
-		propos :"Homo Sapiens 5.0 tente de dialoguer autour de notre dépendance toujours plus grandissante au numérique, de l’omniprésence de la technologie dans nos vies comme moyen d’asservissement, de la diminution de notre rapport au réel, à l’authentique, à la nature. Du danger de la perte de notre esprit réfléchi, curieux et créateur au sein d’une société ultra-numérisée. De notre addiction collective au virtuel au détriment de la réalité. Homo Sapiens 5.0 propose une vision où les humains ne peuvent plus vivre sans la machine, où ils sont assignés à résidence par leur propre volonté, où la solitude est devenue la nouvelle normalité. Cette vision poussée volontairement à l’extrême est un moyen de faire réagir, d’amener à la réflexion autour de nous, de l’humain, du monde de demain, de nos moyens d’action pour nous protéger de la déferlante numérique.",
+		propos :`_Homo Sapiens 5.0_ tente de dialoguer autour de notre dépendance toujours plus grandissante au numérique, de l’omniprésence de la technologie dans nos vies comme moyen d’asservissement, de la diminution de notre rapport au réel, à l’authentique, à la nature. Du danger de la perte de notre esprit réfléchi, curieux et créateur au sein d’une société ultra-numérisée. De notre addiction collective au virtuel au détriment de la réalité. 
+		
+_Homo Sapiens 5.0_ propose une vision où les humains ne peuvent plus vivre sans la machine, où ils sont assignés à résidence par leur propre volonté, où la solitude est devenue la nouvelle normalité. Cette vision poussée volontairement à l’extrême est un moyen de faire réagir, d’amener à la réflexion autour de nous, de l’humain, du monde de demain, de nos moyens d’action pour nous protéger de la déferlante numérique.`,
 		jauge: "",
 		plateau: "",
 		regie: "",
@@ -96,11 +102,6 @@ const partnair = [
 		id: 2,
 		slug: "te-souviens-tu-du-jour-ou-j-ai-coupe-mes-cheveux",
 		name: "Théâtre des Préambules (31)",
-	},
-	{
-		id: 3,
-		slug: "te-souviens-tu-du-jour-ou-j-ai-coupe-mes-cheveux",
-		name: "Espace culturel Saint Cyprien",
 	},
 	{
 		id: 4,
@@ -136,6 +137,16 @@ const partnair = [
 		id: 11,
 		slug: "te-souviens-tu-du-jour-ou-j-ai-coupe-mes-cheveux",
 		name: "Avec l'aide financière du Conseil Départemental de la Haute Garonne",
+	},
+	{
+		id: 3,
+		slug: "j-ai-17-ans-pour-toujours",
+		name: "Reprise de création : En cours de construction",
+	},
+	{
+		id: 22,
+		slug: "j-ai-17-ans-pour-toujours",
+		name: "Ancienne Version : ",
 	},
 	{
 		id: 12,
@@ -181,7 +192,12 @@ const partnair = [
 	{
 		id: 21,
 		slug: "j-ai-17-ans-pour-toujours",
-		name: "Avec l'aide financière et matérielledu département de la Haute Garonne dans le cadre de « Artistes en scène, dispositif exceptionnel d'aide à la résidence de création avec actions culturelles et diffusion »",
+		name: "Avec l'aide financière et matérielle du département de la Haute Garonne dans le cadre de « Artistes en scène, dispositif exceptionnel d'aide à la résidence de création avec actions culturelles et diffusion »",
+	},
+	{
+		id: 23,
+		slug: "Homo",
+		name: "En cours de construction",
 	},
 ];
 
@@ -250,37 +266,37 @@ const photo = [
 	},
 	{
 		id: 11,
-		photo: "/images/17ans/17ans1.webp",
+		photo: "/images/17ans/17ans1.jpg",
 		service: "carousel_te_souviens",
 		slug: "j-ai-17-ans-pour-toujours",
 	},
 	{
 		id: 12,
-		photo: "/images/17ans/17ans2.webp",
+		photo: "/images/17ans/17ans2.jpg",
 		service: "carousel_te_souviens",
 		slug: "j-ai-17-ans-pour-toujours",
 	},
 	{
 		id: 13,
-		photo: "/images/17ans/17ans3.webp",
+		photo: "/images/17ans/17ans3.jpg",
 		service: "carousel_te_souviens",
 		slug: "j-ai-17-ans-pour-toujours",
 	},
 	{
 		id: 14,
-		photo: "/images/17ans/17ans4.webp",
+		photo: "/images/17ans/17ans4.jpg",
 		service: "carousel_te_souviens",
 		slug: "j-ai-17-ans-pour-toujours",
 	},
 	{
 		id: 15,
-		photo: "/images/17ans/17ans5.webp",
+		photo: "/images/17ans/17ans5.jpg",
 		service: "carousel_te_souviens",
 		slug: "j-ai-17-ans-pour-toujours",
 	},
 	{
 		id: 16,
-		photo: "/images/17ans/17ans6.webp",
+		photo: "/images/17ans/17ans6.jpg",
 		service: "carousel_te_souviens",
 		slug: "j-ai-17-ans-pour-toujours",
 	},

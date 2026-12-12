@@ -17,14 +17,8 @@ console.log(isOpen)
             <section className={styles.teamContainer}>
                 {bureau.map((b : TeamsProps)=>(
                     <article className={styles.article} key={b.id}>
-                        <figure className={styles.figure}
-                                onMouseMove={(e) => {
-                                    const r = e.currentTarget.getBoundingClientRect();
-                                    e.currentTarget.style.setProperty("--x", `${e.clientX - r.left}px`);
-                                    e.currentTarget.style.setProperty("--y", `${e.clientY - r.top}px`);
-                                }}>
+                        <figure className={styles.figure}>
                             <Image className={styles.image} fill={true} src={b.image} alt={b.name}/>
-                            <button onClick={() => setIsOpen(isOpen === b.name ? null : b.name)} className={styles.hoverImage} aria-label={`En savoir plus sur ${b.name}`}/>
                         </figure>
                         <h2 className={styles.h2}>{b.name}</h2>
                         <h3 className={styles.h3}>{b.role}</h3>

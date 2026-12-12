@@ -5,6 +5,7 @@ export type SpectacleProps = {
 	slug: string,
 	status: string;
 	title: string;
+	title2?: string;
 	public: string;
 	duration: string;
 	image_url: string;
